@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Content Assistant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: #1f2937;
+            padding: 30px;
+            border-radius: 16px;
+        }
+        textarea {
+            width: 95%;
+            height: 120px;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        button {
+            margin: 15px;
+            padding: 12px 24px;
+            background: #6366f1;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        #result {
+            white-space: pre-wrap;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AI Content Assistant</h1>
+        <p>Your simple content creation workspace.</p>
+        <textarea id="idea" placeholder="Enter your video idea..."></textarea>
+        <br>
+        <button onclick="generate()">Generate Content</button>
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function generate() {
+            const idea = document.getElementById("idea").value.trim();
+            const result = document.getElementById("result");
+
+            if (!idea) {
+                result.textContent = "Please enter an idea first.";
+                return;
+            }
+
+            result.textContent =
+                "Video Title: " + idea +
+                "\n\nDescription: Explore " + idea +
+                " in this exciting video!" +
+                "\n\nHashtags: #YouTube #ContentCreation #AI";
+        }
+    </script>
+</body>
+</html>
