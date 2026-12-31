@@ -23,5 +23,12 @@ License
 
 MIT License
 
-Live Demo:
+## Live Demo
+
+Try the project here:
+
 https://ambamir074.github.io/ai-content-assistant/
+
+## Project Status
+
+This project is actively being developed.
