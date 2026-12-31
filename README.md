@@ -22,3 +22,6 @@ This project aims to provide a simple and accessible workspace for content creat
 License
 
 MIT License
+
+Live Demo:
+https://ambamir074.github.io/ai-content-assistant/
